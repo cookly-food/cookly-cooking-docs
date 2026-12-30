@@ -1,0 +1,4 @@
+site_name: Cookly Culinary Conversion Formulas & Open Reference
+site_description: Open mathematical formulas for oven-to-air-fryer conversion, ingredient weight-to-volume density tables, and multilingual culinary tools by Cookly.
+nav:
+  - Overview & Formulas: index.md
